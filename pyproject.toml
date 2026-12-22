@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppi-readonly-toolkit"
+version = "0.1.0"
+description = "Strictly read-only client for the Portfolio Personal Inversiones (PPI) API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["httpx==0.29.0", "python-dotenv==1.2.4"]
+
+[tool.setuptools]
+py-modules = ["ppi_readonly"]
